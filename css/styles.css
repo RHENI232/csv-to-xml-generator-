@@ -1,0 +1,397 @@
+/* ==========================================================
+   CSV → XML Configurable Converter — Styles
+   ========================================================== */
+
+/* ----------------------------------------------------------
+   RESET & BASE
+   ---------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family:
+        "Segoe UI", Roboto, "Helvetica Neue",
+        Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 2rem;
+}
+
+
+/* ----------------------------------------------------------
+   CONTAINER
+   ---------------------------------------------------------- */
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+
+/* ----------------------------------------------------------
+   HEADINGS
+   ---------------------------------------------------------- */
+
+h1 {
+    font-size: 1.8rem;
+    color: #1a1a2e;
+    margin-bottom: 0.25rem;
+}
+
+h1 + p {
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+h2 {
+    font-size: 1.35rem;
+    color: #1a1a2e;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #e0e4ea;
+}
+
+h3 {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 0.75rem;
+}
+
+
+/* ----------------------------------------------------------
+   CARDS (STEP SECTIONS)
+   ---------------------------------------------------------- */
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 1.5rem 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+
+/* ----------------------------------------------------------
+   FORM ELEMENTS
+   ---------------------------------------------------------- */
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+input[type="text"],
+input[type="file"],
+select {
+    width: 100%;
+    padding: 0.55rem 0.75rem;
+    border: 1px solid #ccd0d8;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+select:focus {
+    outline: none;
+    border-color: #4a6cf7;
+    box-shadow: 0 0 0 3px rgba(74, 108, 247, 0.12);
+}
+
+input[type="file"] {
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+
+/* ----------------------------------------------------------
+   BUTTONS
+   ---------------------------------------------------------- */
+
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.4rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.btn-primary {
+    background-color: #4a6cf7;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #3b5de7;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+.btn-success {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+.btn-group {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+
+/* ----------------------------------------------------------
+   ALERTS
+   ---------------------------------------------------------- */
+
+.alert {
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alert-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+}
+
+
+/* ----------------------------------------------------------
+   CSV PREVIEW TABLE
+   ---------------------------------------------------------- */
+
+.table-wrapper {
+    overflow-x: auto;
+    margin-top: 0.75rem;
+    margin-bottom: 1rem;
+    border-radius: 6px;
+    border: 1px solid #e0e4ea;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+thead {
+    background-color: #f0f2f5;
+}
+
+th,
+td {
+    padding: 0.6rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e0e4ea;
+    white-space: nowrap;
+}
+
+th {
+    font-weight: 700;
+    color: #444;
+}
+
+tbody tr:hover {
+    background-color: #f8f9fb;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ----------------------------------------------------------
+   COLUMN MAPPING ROW
+   ---------------------------------------------------------- */
+
+.column-mapping {
+    display: grid;
+    grid-template-columns: 1.5fr 2fr 1.5fr;
+    gap: 1rem;
+    align-items: end;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #f0f2f5;
+}
+
+.column-mapping:last-of-type {
+    border-bottom: none;
+}
+
+.column-name {
+    font-weight: 700;
+    color: #333;
+    padding-top: 1.6rem;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0 0.5rem;
+}
+
+.checkbox-row input[type="checkbox"] {
+    width: 1.1rem;
+    height: 1.1rem;
+    cursor: pointer;
+}
+
+.checkbox-row label {
+    font-weight: 400;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+
+/* ----------------------------------------------------------
+   CONFIGURATION JSON PREVIEW
+   ---------------------------------------------------------- */
+
+.json-preview {
+    background-color: #f0f2f5;
+    border: 1px solid #e0e4ea;
+    border-radius: 6px;
+    padding: 1rem;
+    max-height: 300px;
+    overflow-y: auto;
+    font-family:
+        "Cascadia Code", "Fira Code", Consolas,
+        monospace;
+    font-size: 0.85rem;
+    white-space: pre;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+
+/* ----------------------------------------------------------
+   XML CODE PREVIEW
+   ---------------------------------------------------------- */
+
+.xml-preview {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    border-radius: 6px;
+    padding: 1.25rem;
+    max-height: 500px;
+    overflow: auto;
+    font-family:
+        "Cascadia Code", "Fira Code", Consolas,
+        monospace;
+    font-size: 0.85rem;
+    white-space: pre;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+
+/* ----------------------------------------------------------
+   HIDDEN SECTIONS
+   ---------------------------------------------------------- */
+
+.hidden {
+    display: none !important;
+}
+
+
+/* ----------------------------------------------------------
+   SPACING UTILITIES
+   ---------------------------------------------------------- */
+
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.mb-1 { margin-bottom: 0.5rem; }
+.mb-2 { margin-bottom: 1rem; }
+
+
+/* ----------------------------------------------------------
+   SEPARATOR
+   ---------------------------------------------------------- */
+
+hr {
+    border: none;
+    border-top: 1px solid #e0e4ea;
+    margin: 1.25rem 0;
+}
+
+
+/* ----------------------------------------------------------
+   RESPONSIVE
+   ---------------------------------------------------------- */
+
+@media (max-width: 640px) {
+
+    body {
+        padding: 1rem;
+    }
+
+    .column-mapping {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+
+    .btn-group {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
